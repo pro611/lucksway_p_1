@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+    background-color: #dcdddd;
+}
+
+.bg{
+    width: 100%;
+    text-align: center;
+}
+.i_1{
+    width: 100%;
+    max-width: 1200px;
+    object-fit: contain;
+}
